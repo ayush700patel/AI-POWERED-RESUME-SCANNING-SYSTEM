@@ -62,7 +62,7 @@ An advanced, intelligent, and fully interactive job application screening system
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/SEIDY-KANTE/ai-powered-resume-scanning-system.git
+git clone https://github.com/username/ai-powered-resume-scanning-system.git
 cd ai-powered-resume-scanning-system
 ```
 
